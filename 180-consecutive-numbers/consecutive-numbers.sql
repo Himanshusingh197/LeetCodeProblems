@@ -1,3 +1,4 @@
+# Write your MySQL query statement below
 WITH temp AS (
     SELECT num,
            LEAD(num, 1) OVER(ORDER BY id) AS next_1,
